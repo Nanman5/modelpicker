@@ -1,7 +1,7 @@
 {
   "$schema": "https://modelpicker.dev/schema/v1.json",
   "version": 1,
-  "generated_at": "2026-12-09T21:11:54.943Z",
+  "generated_at": "2026-12-10T22:55:47.178Z",
   "providers": [
     {
       "id": "anthropic",
